@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 
 [[package]]
@@ -170,11 +170,11 @@ wheels = [
 
 [[package]]
 name = "certifi"
-version = "2026.7.22"
+version = "2026.11.20"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a3/c2/24167ea9858356b47a87a50d39908bfdb72ceeefe0041586e704e5376b3a/certifi-2026.7.22.tar.gz", hash = "sha256:741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55", size = 138112, upload-time = "2026-07-22T03:35:12.644Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz", hash = "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e", size = 128901, upload-time = "2026-11-20T23:37:49.522Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0b/a7/71ac2cff56fec219ed242bb11b8efb69fcc4bec75db06fb7bfe35de520e6/certifi-2026.7.22-py3-none-any.whl", hash = "sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775", size = 136983, upload-time = "2026-07-22T03:35:11.276Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl", hash = "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f", size = 127913, upload-time = "2026-11-20T23:37:48.117Z" },
 ]
 
 [[package]]
@@ -629,10 +629,11 @@ wheels = [
 
 [[package]]
 name = "firecrawl-py"
-version = "4.34.0"
+version = "4.63.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
+    { name = "certifi" },
     { name = "httpx" },
     { name = "nest-asyncio" },
     { name = "pydantic" },
@@ -640,9 +641,9 @@ dependencies = [
     { name = "requests" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8c/5b/91130667d62b7d83815180c576c07793ed0df4bbf59f9fa0da6c2dc0564f/firecrawl_py-4.34.0.tar.gz", hash = "sha256:5cef30b3024d03553fec021ef5710c1405d69c700d8c282496852e2e4b7bd73c", size = 204058, upload-time = "2026-07-31T12:36:58.662Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1c/90/9715a48b89b507ac0e191e020a6b36ee3a17628108f6cb7d46f620a6eeb9/firecrawl_py-4.63.0.tar.gz", hash = "sha256:f32115a77bb029f9fa753af728e84a31939c07c023efb1a0e532a2511ac942a7", size = 175683, upload-time = "2026-12-17T16:29:31.587Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e3/3f/367c399a8cbc4b80da570b1ba462015bdf29a2da2c1bbdff53a94d9b4a7a/firecrawl_py-4.34.0-py3-none-any.whl", hash = "sha256:e88b650c85f8e61b2911465994105a6b9459d70e8857f22041b22784c3a142e2", size = 254974, upload-time = "2026-07-31T12:36:57.343Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/55/d486f677b8285e92a1a27968b8ec424f68ecb14358147ce4f8a417c60ac4/firecrawl_py-4.63.0-py3-none-any.whl", hash = "sha256:57d37dfd702447f9c7fe49ecd1e02d86a78f40d32fb1ae3b40fc63f9cf51932c", size = 190390, upload-time = "2026-12-17T16:29:29.56Z" },
 ]
 
 [[package]]
@@ -907,7 +908,7 @@ dev = [
 requires-dist = [
     { name = "charset-normalizer", specifier = ">=3.5.1" },
     { name = "curl-cffi", specifier = ">=0.16.3,<0.17" },
-    { name = "firecrawl-py", specifier = ">=4.30.3" },
+    { name = "firecrawl-py", specifier = ">=4.63.0" },
     { name = "httpx", specifier = ">=0.28.1" },
     { name = "markdownify", specifier = ">=1.2.3" },
     { name = "numpy", specifier = ">=2.5.3" },
